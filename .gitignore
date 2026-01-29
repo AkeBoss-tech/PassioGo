@@ -3,3 +3,11 @@
 /tests/__pycache__
 /.ipynb_checkpoints
 Testing.ipynb
+
+# Build artifacts
+*.egg-info/
+/dist/
+/build/
+*.pyc
+*.pyo
+__pycache__/

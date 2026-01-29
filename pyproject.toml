@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "PassioGo"
+version = "0.2.2"
+description = "An unofficial API for Passio Go"
+readme = "README.md"
+authors = [
+    {name = "Andrei Thuler", email = "info@andreithuler.com"}
+]
+license = {text = "MIT"}
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Operating System :: OS Independent",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+keywords = ["passio", "transit", "api", "transportation", "bus", "tracking"]
+requires-python = ">=3.8"
+dependencies = [
+    "requests>=2.22.0",
+    "websocket-client>=1.2.0"
+]
+
+[project.urls]
+Documentation = "https://passiogo.readthedocs.io/"
+GitHub = "https://github.com/athuler/PassioGo"
+Sponsor = "https://github.com/sponsors/athuler"
+Changelog = "https://github.com/athuler/PassioGo/blob/main/CHANGELOG.md"
+
+[tool.setuptools]
+packages = ["passiogo"]
+
+[tool.setuptools.package-data]
+passiogo = ["py.typed"]
