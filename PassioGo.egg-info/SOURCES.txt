@@ -1,0 +1,11 @@
+LICENSE
+README.md
+setup.py
+PassioGo.egg-info/PKG-INFO
+PassioGo.egg-info/SOURCES.txt
+PassioGo.egg-info/dependency_links.txt
+PassioGo.egg-info/requires.txt
+PassioGo.egg-info/top_level.txt
+passiogo/__init__.py
+tests/__init__.py
+tests/test_main.py
