@@ -39,6 +39,7 @@ This will create both a source distribution (`.tar.gz`) and a wheel distribution
 To install the built package locally:
 
 ```bash
+# Note: Package name is normalized to lowercase in wheel filename
 pip install dist/passiogo-0.2.2-py3-none-any.whl
 ```
 
@@ -104,6 +105,7 @@ PassioGo/
 
 4. Test the package installation:
    ```bash
+   # Note: Package name is normalized to lowercase in wheel filename
    pip install dist/passiogo-<version>-py3-none-any.whl
    ```
 
@@ -114,6 +116,6 @@ PassioGo/
 
 6. Create a git tag:
    ```bash
-   git tag -a v0.2.2 -m "Release version 0.2.2"
-   git push origin v0.2.2
+   git tag -a vX.Y.Z -m "Release version X.Y.Z"
+   git push origin vX.Y.Z
    ```
